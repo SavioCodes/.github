@@ -80,3 +80,7 @@ flowchart TD
 ## 12. License
 
 State the license and link to `LICENSE`.
+
+## 13. Portfolio Notes
+
+Describe what is production-ready today and what is intentionally simplified.
