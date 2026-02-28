@@ -1,6 +1,7 @@
 ﻿# SavioCodes Community Health Files
 
 Default community standards and templates shared across public repositories in the `SavioCodes` owner.
+These files are meant to enforce baseline engineering hygiene and contributor experience.
 
 ## Included Files
 
